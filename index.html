@@ -1,71 +1,869 @@
-AZ.
-		Home
-		About
-		Skills
-		Experience
-		Projects
-		Education
-		Contact
-WELCOME TO MY PORTFOLIO
-Hi, I'm Abdullai Ziyad
-BCA Graduate | IT Support | Technical Support
-I am a passionate BCA graduate interested in technology, programming, IT support and data analytics. I enjoy solving technical problems, learning new technologies and developing practical applications.
-Explore My Work
-Contact Me
 
-About Me
-I am a Bachelor of Computer Applications (BCA) graduate from Sridevi College, Mangalore. I have foundational knowledge of computer applications, programming, databases and web technologies. I completed practical training in Advanced Java and developed an interest in IT support, technical support and junior software-related roles. I am familiar with basic hardware and software troubleshooting, Windows environments, network connectivity checks, SQL and data reporting tools. I am a quick learner who enjoys solving problems and improving technical skills.
-Technical Skills
-IT Support
-Hardware troubleshooting, software installation, application support, login issue checks and system maintenance.
-Networking
-TCP/IP fundamentals, IPv4 configuration, DNS basics, LAN/Wi-Fi connectivity and ping.
-Programming
-Java, Python fundamentals and C++.
-Web Technologies
-HTML5, CSS3 and foundational JavaScript.
-Database
-MySQL and PostgreSQL fundamentals.
-Data Analytics
-Microsoft Excel, Power BI fundamentals, basic dashboards and data visualization.
-Python Libraries
-Pandas and NumPy fundamentals.
-Operating Systems
-Windows and basic Linux awareness.
-Tools
-VS Code, Jupyter Notebook and Microsoft Excel.
-Internship Experience
-Advanced Java Intern
-Teach Maven Pvt. Ltd.
-Internship Training
-	•	Completed internship training focused on Java programming and object-oriented programming fundamentals.
-	•	Practised writing application logic and understanding how software components work together.
-	•	Gained exposure to debugging, identifying coding errors and following structured problem-solving steps.
-	•	Learned software development workflows and maintainable coding practices.
-My Projects
-01
-Real Estate Property Management
-A web application concept for presenting and managing property listings and related information. Focused on a clear user interface and organizing property details.
-HTML | CSS | JavaScript | Node.js
-02
-House Price Prediction
-A machine learning project exploring housing data to estimate house prices using available input features and reviewing model output.
-Python | Jupyter | Pandas | NumPy | ML
-03
-Data Analytics Dashboard
-A data reporting project using spreadsheet and database concepts to organize information, review trends and communicate key insights.
-Excel | Power BI | SQL
-My Education
-Bachelor of Computer Applications (BCA)
-Sridevi College, Mangalore
-2022 – 2025
-Contact Me
-Let's Connect!
-I am interested in IT Support, Technical Support and Junior Developer opportunities.
-Email: ziyadabdullai13@gmail.com
-Phone:
-Location: Dubai
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdullai Ziyad | Portfolio</title>
 
-Hire Me
-© 2026 Abdullai Ziyad. All Rights Reserved.
-Designed and Developed by Abdullai Ziyad
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0b1120;
+    color: #fff;
+    line-height: 1.7;
+}
+
+:root {
+    --primary: #00d4b1;
+    --dark: #0b1120;
+    --card: #151f32;
+    --text: #b8c3d5;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    background: rgba(11,17,32,.95);
+    border-bottom: 1px solid #253149;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav ul a:hover {
+    color: var(--primary);
+}
+
+.menu-btn {
+    display: none;
+    font-size: 27px;
+    cursor: pointer;
+    color: var(--primary);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 90px;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-tag {
+    color: var(--primary);
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 68px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero h2 {
+    font-size: 23px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: var(--text);
+    max-width: 650px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--primary);
+    color: #07121c;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-right: 12px;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    background: #fff;
+}
+
+.btn-outline {
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    background: transparent;
+}
+
+/* COMMON SECTION */
+
+section {
+    padding: 90px 0;
+}
+
+.section-title {
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: var(--primary);
+}
+
+/* ABOUT */
+
+.about-content {
+    background: var(--card);
+    padding: 35px;
+    border-radius: 12px;
+    border-left: 4px solid var(--primary);
+}
+
+.about-content p {
+    color: var(--text);
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    border-bottom: 3px solid var(--primary);
+}
+
+.skill-card h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.skill-card p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+/* EXPERIENCE */
+
+.experience-card {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 4px solid var(--primary);
+}
+
+.experience-card h3 {
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.experience-card p,
+.experience-card li {
+    color: var(--text);
+}
+
+.experience-card ul {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+/* PROJECTS */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+}
+
+.project-card .number {
+    font-size: 35px;
+    color: var(--primary);
+    font-weight: 800;
+}
+
+.project-card h3 {
+    margin: 10px 0;
+}
+
+.project-card p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.tech {
+    color: var(--primary);
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+/* EDUCATION */
+
+.education-card {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.education-card h3 {
+    color: var(--primary);
+}
+
+/* CONTACT */
+
+.contact-content {
+    text-align: center;
+    background: var(--card);
+    padding: 40px 20px;
+    border-radius: 12px;
+}
+
+.contact-content p {
+    color: var(--text);
+    margin: 10px 0;
+}
+
+.contact-content a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #080d18;
+    color: var(--text);
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+    nav ul {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #151f32;
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .skills-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    section {
+        padding: 70px 0;
+    }
+}
+/* HERO SECTION */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 100px;
+}
+
+.hero-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 700px;
+}
+
+.hero-tag {
+    color: #00d4b1;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 65px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #00d4b1;
+}
+
+.hero h2 {
+    font-size: 21px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #b8c3d5;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* PROFILE IMAGE */
+
+.hero-image {
+    width: 320px;
+    height: 380px;
+    flex-shrink: 0;
+    border: 4px solid #00d4b1;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 30px rgba(0, 212, 177, 0.2);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .hero-layout {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .hero-image {
+        width: 230px;
+        height: 270px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+}@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero h2 {
+        font-size: 17px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .hero-image {
+        width: 200px;
+        height: 240px;
+    }
+
+    .btn {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .about-content {
+        padding: 22px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">AZ.</div>
+
+            <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+            <ul id="navLinks">
+                <li><a href="#home" onclick="closeMenu()">Home</a></li>
+                <li><a href="#about" onclick="closeMenu()">About</a></li>
+                <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+                <li><a href="#experience" onclick="closeMenu()">Experience</a></li>
+                <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+                <li><a href="#education" onclick="closeMenu()">Education</a></li>
+                <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- HOME -->
+
+<!-- HOME / HERO SECTION -->
+
+<section class="hero" id="home">
+    <div class="container">
+
+        <div class="hero-layout">
+
+            <!-- LEFT SIDE: INTRODUCTION -->
+
+            <div class="hero-content">
+
+                <div class="hero-tag">
+                    WELCOME TO MY PORTFOLIO
+                </div>
+
+                <h1>
+                    Hi, I'm <span>Abdullai Ziyad</span>
+                </h1>
+
+                <h2>
+                    BCA Graduate | IT Support | Technical Support
+                </h2>
+
+                <p>
+                    I am a passionate BCA graduate interested in
+                    technology, programming, IT support and data analytics.
+                    I enjoy solving technical problems, learning new
+                    technologies and developing practical applications.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn">
+                        Explore My Work
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE: PROFILE IMAGE -->
+
+            <div class="hero-image">
+
+                <img
+                    src="images/ziyad.jpg"
+                    alt="Abdullai Ziyad Profile Photo"
+                >
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+    <div class="container">
+
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-content">
+            <p>
+                I am a Bachelor of Computer Applications (BCA)
+                graduate from Sridevi College, Mangalore.
+
+                I have foundational knowledge of computer applications,
+                programming, databases and web technologies.
+
+                I completed practical training in Advanced Java and
+                developed an interest in IT support, technical support
+                and junior software-related roles.
+
+                I am familiar with basic hardware and software
+                troubleshooting, Windows environments, network
+                connectivity checks, SQL and data reporting tools.
+
+                I am a quick learner who enjoys solving problems
+                and improving technical skills.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+    <div class="container">
+
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>IT Support</h3>
+                <p>
+                    Hardware troubleshooting, software installation,
+                    application support, login issue checks and
+                    system maintenance.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Networking</h3>
+                <p>
+                    TCP/IP fundamentals, IPv4 configuration,
+                    DNS basics, LAN/Wi-Fi connectivity and ping.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Programming</h3>
+                <p>
+                    Java, Python fundamentals and C++.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Web Technologies</h3>
+                <p>
+                    HTML5, CSS3 and foundational JavaScript.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Database</h3>
+                <p>
+                    MySQL and PostgreSQL fundamentals.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Data Analytics</h3>
+                <p>
+                    Microsoft Excel, Power BI fundamentals,
+                    basic dashboards and data visualization.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python Libraries</h3>
+                <p>
+                    Pandas and NumPy fundamentals.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Operating Systems</h3>
+                <p>
+                    Windows and basic Linux awareness.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Tools</h3>
+                <p>
+                    VS Code, Jupyter Notebook and Microsoft Excel.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section id="experience">
+    <div class="container">
+
+        <h2 class="section-title">Internship <span>Experience</span></h2>
+
+        <div class="experience-card">
+
+            <h3>Advanced Java Intern</h3>
+
+            <h4>Teach Maven Pvt. Ltd.</h4>
+
+            <p>Internship Training</p>
+
+            <ul>
+                <li>
+                    Completed internship training focused on Java
+                    programming and object-oriented programming fundamentals.
+                </li>
+
+                <li>
+                    Practised writing application logic and understanding
+                    how software components work together.
+                </li>
+
+                <li>
+                    Gained exposure to debugging, identifying coding errors
+                    and following structured problem-solving steps.
+                </li>
+
+                <li>
+                    Learned software development workflows and
+                    maintainable coding practices.
+                </li>
+            </ul>
+
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+    <div class="container">
+
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="number">01</div>
+
+                <h3>Real Estate Property Management</h3>
+
+                <p>
+                    A web application concept for presenting and
+                    managing property listings and related information.
+                    Focused on a clear user interface and organizing
+                    property details.
+                </p>
+
+                <div class="tech">
+                    HTML | CSS | JavaScript | Node.js
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="number">02</div>
+
+                <h3>House Price Prediction</h3>
+
+                <p>
+                    A machine learning project exploring housing
+                    data to estimate house prices using available
+                    input features and reviewing model output.
+                </p>
+
+                <div class="tech">
+                    Python | Jupyter | Pandas | NumPy | ML
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="number">03</div>
+
+                <h3>Data Analytics Dashboard</h3>
+
+                <p>
+                    A data reporting project using spreadsheet
+                    and database concepts to organize information,
+                    review trends and communicate key insights.
+                </p>
+
+                <div class="tech">
+                    Excel | Power BI | SQL
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+    <div class="container">
+
+        <h2 class="section-title">My <span>Education</span></h2>
+
+        <div class="education-card">
+
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+
+            <p>Sridevi College, Mangalore</p>
+
+            <p>2022 – 2025</p>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+    <div class="container">
+
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <div class="contact-content">
+
+            <h3>Let's Connect!</h3>
+
+            <p>
+                I am interested in IT Support, Technical Support
+                and Junior Developer opportunities.
+            </p>
+
+            <p>
+                Email:
+                <a href="mailto:ziyadabdullai13@gmail.com">
+                    ziyadabdullai13@gmail.com
+                </a>
+            </p>
+
+            <p>
+                Phone:
+                <a href="tel:+919746570336">
+                    +91 9746570336
+                </a>
+            </p>
+
+            <p>
+                Location: Dubai
+            </p>
+
+            <br>
+
+            <a href="mailto:ziyadabdullai13@gmail.com" class="btn">
+                Hire Me
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>
+        © 2026 Abdullai Ziyad. All Rights Reserved.
+    </p>
+    <p>Designed and Developed by Abdullai Ziyad</p>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+
+function closeMenu() {
+    document.getElementById("navLinks").classList.remove("active");
+}
+</script>
+
+</body>
+</html>
